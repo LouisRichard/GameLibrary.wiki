@@ -1,4 +1,4 @@
-[[:video_game: Home|Home]]  
+[:video_game: Home](Home "Is this tooltip really usefull?")  
 [:spiral_notepad: IceScrum - taskboard](https://cloud.icescrum.com/p/ "Taskboard IceScrum")
 
 Appendix:  
