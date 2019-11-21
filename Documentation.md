@@ -7,3 +7,6 @@ This page is the hub of the documentation. Everything about the documentation wi
 ## Sprint 3 - View library
 
 ## Sprint 4 - Import/Export library
+
+## Teachers' expectations
+[[The notion of "DONE"|Notion-of-DONE]]  
