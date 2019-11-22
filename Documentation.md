@@ -3,6 +3,7 @@ This page is the hub of the documentation. Everything about the documentation wi
 ## Sprint 1 - Register/Login
 [[Initial planning|Initial-plannning]]  
 [[MCD + MLD|MCD-MLD]]  
+[[Wireframes and mockups|Wireframes-and-mockups]]
 
 ## Sprint 2 - Add game to library
 
