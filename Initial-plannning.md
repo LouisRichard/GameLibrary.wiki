@@ -3,3 +3,4 @@ This is our initial planning, we agreed on it with our Project Owner. We may add
   
 Features we might add (don't ask for them, we said "_might_") :
 * Autofill the **addAGameForm** with online database (for example [MobyGame DB](https://www.mobygames.com/))
+* Compare your library with your friends
