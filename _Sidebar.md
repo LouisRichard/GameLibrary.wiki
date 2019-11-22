@@ -2,7 +2,7 @@
 [[:notebook: Documentation|Documentation]]  
 [:spiral_notepad: IceScrum - taskboard](https://cloud.icescrum.com/p/ "Taskboard IceScrum")  
 
-Appendix:  
+Appendixes:  
 [[:floppy_disk: Installation guide|Installation-guide]]  
 [:page_with_curl: Licence](https://github.com/LouisRichard/GameLibrary/blob/master/LICENCE.MD)  
 [[:minidisc: Softwares used|Softwares-used]]
