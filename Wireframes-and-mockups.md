@@ -1,5 +1,7 @@
 ## Sprint 1 - Register/Login
 ### Wireframe
+This is the wireframe of the login view :  
+![Wireframe](https://github.com/LouisRichard/GameLibrary/blob/Sprint1/Documentation/Export/SP1_WireframeLogin.png)
 ### Mockups
 * Login  
 ![Login](https://github.com/LouisRichard/GameLibrary/blob/Sprint1/Documentation/Export/SP1_Login.png)
