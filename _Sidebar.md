@@ -1,6 +1,7 @@
 [[:video_game: Home|Home]]  
 [[:notebook: Documentation|Documentation]]  
-[:spiral_notepad: IceScrum - taskboard](https://cloud.icescrum.com/p/ "Taskboard IceScrum")  
+[:spiral_notepad: IceScrum](https://cloud.icescrum.com/p/GAMELIB/#/project "Taskboard IceScrum")  
+[[:: Download|Download]]
 
 Appendixes:  
 [[:floppy_disk: Installation guide|Installation-guide]]  
