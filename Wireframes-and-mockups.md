@@ -1,6 +1,12 @@
 ## Sprint 1 - Register/Login
-### Wireframes
+### Wireframe
 ### Mockups
+* Login  
+![Login](https://github.com/LouisRichard/GameLibrary/blob/Sprint1/Documentation/Export/SP1_Login.png)
+* Register  
+![Register](https://github.com/LouisRichard/GameLibrary/blob/Sprint1/Documentation/Export/SP1_Register.png)
+* Register valid  
+![RegisterValid](https://github.com/LouisRichard/GameLibrary/blob/Sprint1/Documentation/Export/SP1_RegisterValid.png)
 
 ## Sprint 2 - Add game to library
 ### Wireframes
