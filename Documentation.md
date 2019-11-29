@@ -6,7 +6,8 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[Wireframes and mockups|Wireframes-and-mockups]]  
 [[UML diagram|UML-diagram]]  
 [[Class diagram|Class-diagram]]  
-[[Sequence diagrams|Sequence-diagram]]
+[[Sequence diagrams|Sequence-diagram]]  
+[[Functionnalities|Sprint-1-functionnalities]]
 
 ## Sprint 2 - Add game to library
 
