@@ -14,5 +14,5 @@ After closing "My library" window, you get disconnected.
 
 ## User preferences
 This functionnality keeps infos about the user. (Don't worry for your privacy, it's safe. Check the source code if you don't believe me!)  
-We store the location of your library. each user has his own location stored.
-We store the location of "login-register" window. This one is not personalized because we don't know who's behind the screen before they're logged.
+We store the location of your library. each user has his own location stored.  
+We also store the location of "login-register" window. This one is not personalized because we don't know who's behind the screen before they're logged.
