@@ -4,9 +4,11 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[Initial planning|Initial-plannning]]  
 [[MCD + MLD|MCD-MLD]]  
 [[Wireframes and mockups|Wireframes-and-mockups]]  
+  
 [[UML diagram|UML-diagram]]  
 [[Class diagram|Class-diagram]]  
 [[Sequence diagrams|Sequence-diagram]]  
+  
 [[Functionnalities|Sprint-1-functionnalities]]
 
 ## Sprint 2 - Add game to library
