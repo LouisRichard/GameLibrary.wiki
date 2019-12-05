@@ -9,7 +9,8 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[Class diagram|Class-diagram]]  
 [[Sequence diagrams|Sequence-diagram]]  
   
-[[Functionnalities|Sprint-1-functionnalities]]
+[[Functionnalities|Sprint-1-functionnalities]]  
+[[Sprint Retrospective|Sprint-retrospective]]
 
 ## Sprint 2 - Add game to library
 
