@@ -13,8 +13,8 @@
 * Sur IceScrum, beaucoup de tâches inutiles ou pas claires ont été créées puis supprimées.
 * Nous ne sommes pas sûr que ce point est vraiment négatif : nous avons à plusieurs reprises pris contact avec le Product Owner pour légèrement modifier les demandes qui ne correspondaient pas toujours à notre projet (par exemple, livrer à l'heure demandée mais faire la sprint retrospective après la livraison pour y inclure les éventuels points importants de la livraison)
 
-## Sprint 2 - 
+## Sprint 2 - Add game to library
 
-## Sprint 3 -
+## Sprint 3 - View library
 
-## Sprint 4 - 
+## Sprint 4 - Import/Export library
