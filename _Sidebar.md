@@ -1,5 +1,5 @@
 [[:video_game: Home|Home]]  
-[[:arrow_down: Download|Download]]  
+[:arrow_down: Download](https://github.com/LouisRichard/GameLibrary/tree/master/Installer)  
 [[:floppy_disk: Installation guide|Installation-guide]]  
 
 Appendixes:  
