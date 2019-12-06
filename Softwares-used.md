@@ -3,6 +3,7 @@ This is a list of softwares that we used during this project.
 * [HeidiSQL](https://www.heidisql.com/download.php) to manage the database.
 * [Visual Studio](https://visualstudio.microsoft.com/downloads/) to code the program.
 ## Documentation
+* [Doxygen](http://www.doxygen.nl/download.html) to make our documentation.
 * [draw.io](https://www.draw.io/) to model our database.
 * [GanttProject](https://www.ganttproject.biz/) to plan our project.
 * [Paint.NET](https://www.getpaint.net/download.html#download) to modify .PNG while keeping transparency.
