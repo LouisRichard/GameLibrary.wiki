@@ -11,7 +11,7 @@ This page is the hub of the documentation. Everything about the documentation wi
   
 [[Functionnalities|Sprint-1-functionnalities]]  
 [[Technical documentation|Technical-documentation]]  
-[[Sprint Retrospective|Sprint-retrospective]]
+[[Sprint Retrospective (french)|Sprint-retrospective]]
 
 ## Sprint 2 - Add game to library
 
