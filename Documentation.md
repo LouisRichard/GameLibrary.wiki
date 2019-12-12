@@ -10,8 +10,10 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[Sequence diagrams|Sequence-diagram]]  
   
 [[Functionnalities|Sprint-1-functionnalities]]  
-[[Technical documentation|Technical-documentation]]  
-[[Sprint Retrospective (Fr)|Sprint-retrospective]]
+[[Technical documentation|Technical-documentation]]
+  
+[[Sprint Retrospective (French)|Sprint-retrospective]]  
+[[Sprint Review (French)|Sprint-review]]  
 
 ## Sprint 2 - Add game to library
 
