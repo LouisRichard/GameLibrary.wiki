@@ -2,20 +2,32 @@ This page is the hub of the documentation. Everything about the documentation wi
 
 ## Sprint 1 - Register/Login
 [[Initial planning|Initial-plannning]]  
-[[MCD + MLD|MCD-MLD]]  
-[[Wireframes and mockups|Wireframes-and-mockups]]  
+[[MCD + MLD|MCD-MLD#sprint-1---registerlogin]]  
+[[Wireframes and mockups|Wireframes-and-mockups#sprint-1---registerlogin]]  
   
 [[UML diagrams|UML-diagram]]  
-[[Class diagrams|Class-diagram]]  
+[[Class diagrams|Class-diagram#sprint-1---registerlogin]]  
 [[Sequence diagrams|Sequence-diagram]]  
   
 [[Functionnalities|Sprint-1-functionnalities]]  
-[[Technical documentation|Technical-documentation]]
+[[Technical documentation|Technical-documentation#sprint-1---registerlogin]]
   
-[[Sprint Retrospective (French)|Sprint-retrospective]]  
-[[Sprint Review (French)|Sprint-review]]  
+[[Sprint Retrospective (French)|Sprint-retrospective#sprint-1---registerlogin]]  
+[[Sprint Review (French)|Sprint-review#sprint-1---registerlogin]]  
 
 ## Sprint 2 - Add game to library
+[[MCD + MLD|MCD-MLD#sprint-2---add-game-to-library]]  
+[[Wireframes and mockups|Wireframes-and-mockups#sprint-2---add-game-to-library]]  
+  
+[[UML diagrams|UML-diagram#sprint-2---add-game-to-library]]  
+[[Class diagrams|Class-diagram#sprint-2---add-game-to-library]]  
+[[Sequence diagrams|Sequence-diagram#sprint-2---add-game-to-library]]  
+  
+[[Functionnalities|Sprint-2-functionnalities]]  
+[[Technical documentation|Technical-documentation#sprint-2---add-game-to-library]]
+  
+[[Sprint Retrospective (French)|Sprint-retrospective#sprint-2---add-game-to-library]]  
+[[Sprint Review (French)|Sprint-review#sprint-2---add-game-to-library]]  
 
 ## Sprint 3 - View library
 
