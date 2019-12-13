@@ -3,7 +3,7 @@
 [[:floppy_disk: Installation guide|Installation-guide]]  
 
 Appendixes:  
-[[:notebook: Documentation|Documentation]]  
+[[:notebook: Documentation|Documentation#sprint-2---add-game-to-library]]  
 [:page_with_curl: Licence](https://github.com/LouisRichard/GameLibrary/blob/master/LICENCE.MD)  
 [[:minidisc: Softwares used|Softwares-used]]
 
