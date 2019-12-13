@@ -10,5 +10,6 @@ Appendixes:
 Externals resources :  
 [:cyclone: GitHub](https://github.com/LouisRichard/GameLibrary "Our GitHub")
 [:spiral_notepad: IceScrum](https://cloud.icescrum.com/p/GAMELIB/#/project "Our IceScrum")  
+[:clipboard: Class diagram relations](https://creately.com/blog/diagrams/understanding-the-relationships-between-classes/)  
 [:books: Kickoff Project](https://bitbucket.org/NGY_CPNV/projetcsharp_2019_2020/wiki/kickoffprojetcsharp "Kickoff on BitBucket")  
 [:globe_with_meridians: MVVM Pattern](https://docs.microsoft.com/en-us/previous-versions/msp-n-p/hh848246(v=pandp.10)?redirectedfrom=MSDN "Microsoft Docs")  
