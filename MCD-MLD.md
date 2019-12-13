@@ -1,3 +1,4 @@
+## Sprint 1 - Register/Login
 We worked out how the database should be modeled.  
 We came to this conclusion : 
 ### MCD
@@ -6,4 +7,6 @@ We came to this conclusion :
 ### MLD
 ![MLD](https://github.com/LouisRichard/GameLibrary/blob/Sprint1/Documentation/Export/SP1_MLD.png)
 
-###### You can find the original file [here](https://github.com/LouisRichard/GameLibrary/tree/Sprint1/Documentation/Database "Original .drawio file").
+## Sprint 2 - Add game to library
+## Sprint 3 - View library
+## Sprint 4 - Import/Export library
