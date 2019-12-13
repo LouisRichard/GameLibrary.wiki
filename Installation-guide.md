@@ -1,7 +1,7 @@
 By following this guide, you should be able to use our program.
 
 **Method 1 :**
-* Click on ```⬇️ Download``` in the sidebar on the right.
+* Click on "⬇️ Download" in the sidebar on the right.
 * Download SP1_setup.exe and SP1_SetupGameLibrary.msi (you can download them by clicking the ```Download``` button next to history).  
 * Make sure that the two files are in the same directory.
 * Run SP1_SetupGameLibrary.msi.
