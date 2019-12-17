@@ -9,7 +9,7 @@ Tout d'abord pour le livrable, la [[notion of DONE|Notion-of-DONE]] a été bien
 Au niveau du code, il était bien commenté et les sources ont été citées.  
 Pour le IceScrum, je ne m'attendais à ce que tous les sprints soient déjà planifiés. Par contre il ne faut pas clore les sprints, laissez le product owner s'en occuper car cela mets les stories en DONE et plus en IN REVIEW.  
 **D1** : Pour le prochain sprint, pouvons-nous supprimer le JSON pour la fenêtre de connexion (LoginRegister) ? Nous trouvons peu sensé de rouvrir cette fenêtre à un emplacement spécifique alors que le dernier utilisateur à l'avoir ouverte n'est pas forcement l'utilisateur actuel.  
-Nous pensons donc utiliser une propriété du formulaire (LoginRegister) pour qu'il se rouvre au même endroit où il a été fermé et stocker la position de la fenêtre de la bibliothèque (MyLibrary) dans un JSON.
+Nous pensons donc utiliser une propriété du formulaire (LoginRegister) pour qu'il se rouvre au même endroit où il a été fermé et stocker la position de la fenêtre de la bibliothèque (MyLibrary) dans un JSON.  
 **PO** : C'est OK, vous avez mon accord.
 
 ## Sprint 2 - Add game to library
