@@ -5,9 +5,9 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[MCD + MLD|MCD-MLD#sprint-1---registerlogin]]  
 [[Wireframes and mockups|Wireframes-and-mockups#sprint-1---registerlogin]]  
   
-TODO [[UML diagrams|UML-diagram]]  
+[[UML diagrams|UML-diagram#sprint-1---registerlogin]]  
 [[Class diagrams|Class-diagram#sprint-1---registerlogin]]  
-TODO [[Sequence diagrams|Sequence-diagram]]  
+[[Sequence diagrams|Sequence-diagram#sprint-1---registerlogin]]  
   
 [[Functionnalities|Sprint-1-functionnalities]]  
 [[Technical documentation|Technical-documentation#sprint-1---registerlogin]]
