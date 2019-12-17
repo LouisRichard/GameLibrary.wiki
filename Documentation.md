@@ -13,10 +13,10 @@ TODO [[Sequence diagrams|Sequence-diagram]]
 [[Technical documentation|Technical-documentation#sprint-1---registerlogin]]
   
 [[Sprint Retrospective (French)|Sprint-retrospective#sprint-1---registerlogin]]  
-TODO [[Sprint Review (French)|Sprint-review#sprint-1---registerlogin]]  
+[[Sprint Review (French)|Sprint-review#sprint-1---registerlogin]]  
 
 ## Sprint 2 - Add game to library
-[[MCD + MLD|MCD-MLD#sprint-2---add-game-to-library]]  
+TODO [[MCD + MLD|MCD-MLD#sprint-2---add-game-to-library]]  
 TODO [[Wireframes and mockups|Wireframes-and-mockups#sprint-2---add-game-to-library]]  
   
 TODO [[UML diagrams|UML-diagram#sprint-2---add-game-to-library]]  
