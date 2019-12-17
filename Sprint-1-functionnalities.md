@@ -14,7 +14,7 @@ By logging in, your account will try to connect to the local SQLite DB.
 When login has complete successfully, the "Login" window disappear and you're prompted with "My library" window.  
 After closing "My library" window, you get disconnected.
 
-## User preferences
+## ~~User preferences~~ (Not implemented)
 This functionnality keeps infos about the user. (Don't worry for your privacy, it's safe. Check the source code if you don't believe me!)  
   
 We store the location of your library. each user has his own location stored.  
