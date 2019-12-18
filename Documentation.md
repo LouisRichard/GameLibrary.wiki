@@ -33,5 +33,10 @@ TODO [[Sprint Review (French)|Sprint-review#sprint-2---add-game-to-library]]
 
 ## Sprint 4 - Import/Export library
 
-## Teachers' expectations
+## Teachers' expectations and Project conventions
+[Kickoff Project](https://bitbucket.org/NGY_CPNV/projetcsharp_2019_2020/wiki/Kickoffprojetcsharp.md)  
+[MVVM Pattern](https://docs.microsoft.com/en-us/previous-versions/msp-n-p/hh848246(v=pandp.10)?redirectedfrom=MSDN)  
 [[The notion of "DONE"|Notion-of-DONE]]  
+
+[Class diagram relations](https://creately.com/blog/diagrams/understanding-the-relationships-between-classes/)  
+[Naming convention for controls](https://docs.microsoft.com/en-us/previous-versions/visualstudio/visual-basic-6/aa263493(v=vs.60))
