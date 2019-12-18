@@ -22,7 +22,7 @@ We considered that making a wireframe for this popup is useless. Only the mockup
 ![Wireframe_MyLibrary]()
 ### Mockups
 #### LoginRegister form
-These mockups didn't change, you can find them under [Sprint 1](https://github.com/LouisRichard/GameLibrary/wiki/Wireframes-and-mockups#loginregister-form-1).
+These mockups didn't change, you can find them under [[Sprint 1|Wireframes-and-mockups#loginregister-form-1]].
 #### MyLibrary form
 ![Mockup_MyLibrary]()
 
