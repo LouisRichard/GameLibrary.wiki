@@ -30,19 +30,19 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[Sprint Review (French)|Sprint-review#sprint-2---add-game-to-library]]  
 
 ## Sprint 3 - View library
-[[New planning|Initial-plannning]]  
-[[MCD + MLD|MCD-MLD]]  
-[[Wireframes and mockups|Wireframes-and-mockups]]  
+[[New planning|New-plannning]]  
+[[MCD + MLD|MCD-MLD#sprint-3---view-library]]  
+[[Wireframes and mockups|Wireframes-and-mockups#sprint-3---view-library]]  
   
-[[UML diagrams|UML-diagram]]  
-[[Class diagrams|Class-diagram]]  
-[[Sequence diagrams|Sequence-diagram]]  
+[[UML diagrams|UML-diagram#sprint-3---view-library]]  
+[[Class diagrams|Class-diagram#sprint-3---view-library]]  
+[[Sequence diagrams|Sequence-diagram#sprint-3---view-library]]  
   
 [[Functionnalities|Sprint-3-functionnalities]]  
-[[Technical documentation|Technical-documentation]]
+[[Technical documentation|Technical-documentation#sprint-3---view-library]]
   
-[[Sprint Retrospective (French)|Sprint-retrospective]]  
-[[Sprint Review (French)|Sprint-review]]  
+[[Sprint Retrospective (French)|Sprint-retrospective#sprint-3---view-library]]  
+[[Sprint Review (French)|Sprint-review#sprint-3---view-library]]  
 
 ## Sprint 4 - Import/Export library
 
