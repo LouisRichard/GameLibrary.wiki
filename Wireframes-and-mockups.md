@@ -17,7 +17,7 @@
 We applied a naming convention for controls so this wireframe changed a little bit, here's the new version :  
 ![Wireframe_LoginRegister](https://github.com/LouisRichard/GameLibrary/blob/Sprint2/Documentation/Export/SP2_WireframeLoginRegister.png)
 #### RegisterValid form
-We considered that making a wireframe for this popup is useless. Only the mockup is to be made.
+We considered that making a wireframe for this popup is useless. Only the mockup is to be made. It will be a part of the mockups of the parent form.
 #### MyLibrary form
 ![Wireframe_MyLibrary](https://github.com/LouisRichard/GameLibrary/blob/Sprint2/Documentation/Export/SP2_WireframeMyLibrary.png)
 ### Mockups
@@ -29,8 +29,20 @@ These mockups didn't change, you can find them under [[Sprint 1|Wireframes-and-m
 
 ## Sprint 3 - View library
 ### Wireframes
+#### LoginRegister form
+This wireframe didn't change, you can find the last version under [[Sprint 2|Wireframes-and-mockups#loginregister-form-2]].
+#### MyLibrary form
+**/!\ UNDER CONSTRUCTION /!\\**
 ### Mockups
+#### LoginRegister form
+These mockups didn't change, you can find their last version under [[Sprint 1|Wireframes-and-mockups#loginregister-form-1]].
+#### MyLibrary form
+**/!\ UNDER CONSTRUCTION /!\\**
 
 ## Sprint 4 - Import/Export library
 ### Wireframes
+#### LoginRegister form
+#### MyLibrary form
 ### Mockups
+#### LoginRegister form
+#### MyLibrary form
