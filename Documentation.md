@@ -5,9 +5,7 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[MCD + MLD|MCD-MLD#sprint-1---registerlogin]]  
 [[Wireframes and mockups|Wireframes-and-mockups#sprint-1---registerlogin]]  
   
-[[UML diagrams|UML-diagram#sprint-1---registerlogin]]  
 [[Class diagrams|Class-diagram#sprint-1---registerlogin]]  
-[[Sequence diagrams|Sequence-diagram#sprint-1---registerlogin]]  
   
 [[Functionnalities|Sprint-1-functionnalities]]  
 [[Technical documentation|Technical-documentation#sprint-1---registerlogin]]
@@ -19,9 +17,7 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[MCD + MLD|MCD-MLD#sprint-2---add-game-to-library]]  
 [[Wireframes and mockups|Wireframes-and-mockups#sprint-2---add-game-to-library]]  
   
-[[UML diagrams|UML-diagram#sprint-2---add-game-to-library]]  
 [[Class diagrams|Class-diagram#sprint-2---add-game-to-library]]  
-[[Sequence diagrams|Sequence-diagram#sprint-2---add-game-to-library]]  
   
 [[Functionnalities|Sprint-2-functionnalities]]  
 [[Technical documentation|Technical-documentation#sprint-2---add-game-to-library]]
