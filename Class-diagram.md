@@ -10,12 +10,25 @@ Our diagrams are based on the projects inside our solution.
 
 ## Sprint 2 - Add game to library
 ### GameLibrary
-There is no class anymore in GameLibrary.
+There is no class anymore in GameLibrary. GameLibrary only contains forms.
 ### DataManager
 ![dataManager_class diagram](https://github.com/LouisRichard/GameLibrary/blob/Sprint2/Documentation/Export/SP2_ClassDiagrams-DataManager.png)
 ### DatabaseManager
 ![databaseManager_class diagram](https://github.com/LouisRichard/GameLibrary/blob/Sprint2/Documentation/Export/SP2_ClassDiagrams-DatabaseManager.png)
 
 ## Sprint 3 - View library
+### GameLibrary
+There are no class since [[Sprint 2|Class-diagram#gamelibrary-1]] in GameLibrary.
+### DataManager
+We only removed the exception class to make it's own diagram. You can find out why under [[Exception|Class-diagram#exception]].
+![dataManager_class diagram](https://github.com/LouisRichard/GameLibrary/blob/Sprint3/Documentation/Export/SP3_ClassDiagrams-DataManager.png)
+### DatabaseManager
+This diagram didn't change, you can find it's last version under [[Sprint 2|Class-diagram#databasemanager-1]].
+### Exception
+We chose to make a diagram only for our exceptions because they take a lot of space. Before they weren't correctly represented, inheritance wasn't in the diagram. We chose to make a diagram only for exception and now inheritance is shown. We think that this choice is justified.
+![exception_class diagram](https://github.com/LouisRichard/GameLibrary/blob/Sprint3/Documentation/Export/SP3_ClassDiagrams-Exception.png)
 
 ## Sprint 4 - Import/Export library
+### DataManager
+### DatabaseManager
+### Exception
