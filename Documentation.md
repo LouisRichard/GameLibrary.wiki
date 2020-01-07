@@ -48,5 +48,6 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[The notion of "DONE"|Notion-of-DONE]]  
 
 [C# Coding Standards](https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md)  
+[Controls naming convention](https://docs.microsoft.com/en-us/previous-versions/visualstudio/visual-basic-6/aa263493(v=vs.60))  
 [Class diagram relations](https://creately.com/blog/diagrams/understanding-the-relationships-between-classes/)  
-[Naming convention for controls](https://docs.microsoft.com/en-us/previous-versions/visualstudio/visual-basic-6/aa263493(v=vs.60))
+[Git comment naming convention](https://github.com/ktaranov/naming-convention/blob/master/Git%20Comment%20Convention.md)  
