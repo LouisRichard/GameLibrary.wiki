@@ -37,7 +37,9 @@ This wireframe didn't change, you can find the last version under [[Sprint 2|Wir
 #### LoginRegister form
 These mockups didn't change, you can find their last version under [[Sprint 1|Wireframes-and-mockups#loginregister-form-1]].
 #### MyLibrary form
-**/!\ UNDER CONSTRUCTION /!\\**
+**/!\ UNDER CONSTRUCTION /!\\**  
+AddAGame didn't change, you can find its last version under [[Sprint 2|Wireframes-and-mockups#mylibrary-form-2]].
+![Mockup_EditAGame](https://github.com/LouisRichard/GameLibrary/blob/Sprint3/Documentation/Export/SP3_EditAGame.png)
 
 ## Sprint 4 - Import/Export library
 ### Wireframes
