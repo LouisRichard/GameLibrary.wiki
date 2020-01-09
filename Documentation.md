@@ -51,3 +51,4 @@ This page is the hub of the documentation. Everything about the documentation wi
 [Controls naming convention](https://docs.microsoft.com/en-us/previous-versions/visualstudio/visual-basic-6/aa263493(v=vs.60))  
 [Class diagram relations](https://creately.com/blog/diagrams/understanding-the-relationships-between-classes/)  
 [Git comment naming convention](https://github.com/ktaranov/naming-convention/blob/master/Git%20Comment%20Convention.md)  
+[UML diagram format](https://support.office.com/en-gb/article/create-a-uml-use-case-diagram-92cc948d-fc74-466c-9457-e82d62ee1298)
