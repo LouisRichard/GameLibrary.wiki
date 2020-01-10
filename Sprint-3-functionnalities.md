@@ -8,7 +8,7 @@ This functionnality gives you the power you've always wanted, being able to add 
   
 For this sprint, you will only be able to specify the title and the platform of the game. But maybe in next sprints, we'll add other fields.
 
-## CRUD
+## CRUD (Not fully implemented)
 CRUD as Create, Read, Update, Delete. As CRUD means four things, you'll find what these means just under this paragraph.  
   
 _CREATE_. The first letter of the CRUD is represented in the process of adding a game to your library.  
@@ -16,6 +16,8 @@ _READ_. The second letter of the CRUD is represented in the process of viewing y
 _UPDATE_. The third letter of the CRUD is represented in the process of editing a game from your library.  
 _DELETE_. The fourth letter of the CRUD is represented in the process of deleting a game from your library.  
 ###### what a nice poem :=)
+
+Update current state is WIP, it's the only part of the CRUD that hasn't been made
 
 ## View the library
 Viewing your library means two things : viewing your library and being able to sort it (recursivity confirmed).  
