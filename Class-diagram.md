@@ -20,7 +20,7 @@ There is no class anymore in GameLibrary. GameLibrary only contains forms.
 ### GameLibrary
 There are no class since [[Sprint 2|Class-diagram#gamelibrary-1]] in GameLibrary.
 ### DataManager
-We only removed the exception class to make it's own diagram. You can find out why under [[Exception|Class-diagram#exception]].
+We removed the exception class to make it's own diagram. You can find out why under [[Exception|Class-diagram#exception]].
 ![dataManager_class diagram](https://github.com/LouisRichard/GameLibrary/blob/Sprint3/Documentation/Export/SP3_ClassDiagrams-DataManager.png)
 ### DatabaseManager
 This diagram didn't change, you can find it's last version under [[Sprint 2|Class-diagram#databasemanager-1]].
