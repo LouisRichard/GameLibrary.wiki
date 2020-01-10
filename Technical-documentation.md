@@ -6,5 +6,6 @@ Our technical documentation has been made with Doxygen. You can read it by downl
 [TechnicalDocumentation.zip](https://github.com/LouisRichard/GameLibrary/raw/Sprint2/Documentation/Technical%20documentation/Sprint%202/TechnicalDoc.zip)
 
 ## Sprint 3 - View library
+[TechnicalDocumentation.zip](https://github.com/LouisRichard/GameLibrary/raw/Sprint3/Documentation/Technical%20documentation/Sprint%203/TechnicalDoc.zip)
 
 ## Sprint 4 - Import/Export library
