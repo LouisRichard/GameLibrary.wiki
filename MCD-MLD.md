@@ -11,4 +11,6 @@ We came to this conclusion :
 The database models are the same as the ones in [[Sprint 1|MCD-MLD#sprint-1---registerlogin]].
 
 ## Sprint 3 - View library
+We added the id of the platform in the library table. It doesn't change the MCD.
+![MLD](https://github.com/LouisRichard/GameLibrary/blob/Sprint3/Documentation/Export/SP3_MLD.png)
 ## Sprint 4 - Import/Export library
