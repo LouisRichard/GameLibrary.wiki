@@ -5,5 +5,6 @@ Not done.
 Not done.
 
 ## Sprint 3 - View library
+Not done.
 
 ## Sprint 4 - Import/Export library
