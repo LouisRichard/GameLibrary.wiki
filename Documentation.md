@@ -14,7 +14,6 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[Sprint Review (French)|Sprint-review#sprint-1---registerlogin]]  
 
 ## Sprint 2 - Add game to library
-[[MCD + MLD|MCD-MLD#sprint-2---add-game-to-library]]  
 [[Wireframes and mockups|Wireframes-and-mockups#sprint-2---add-game-to-library]]  
   
 [[Class diagrams|Class-diagram#sprint-2---add-game-to-library]]  
