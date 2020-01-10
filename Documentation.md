@@ -31,7 +31,6 @@ This page is the hub of the documentation. Everything about the documentation wi
   
 [[UML diagrams|UML-diagram#sprint-3---view-library]]  
 [[Class diagrams|Class-diagram#sprint-3---view-library]]  
-[[Sequence diagrams|Sequence-diagram#sprint-3---view-library]]  
   
 [[Functionnalities|Sprint-3-functionnalities]]  
 [[Technical documentation|Technical-documentation#sprint-3---view-library]]
