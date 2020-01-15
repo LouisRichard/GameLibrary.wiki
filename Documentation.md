@@ -38,11 +38,22 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[Sprint Retrospective (French)|Sprint-retrospective#sprint-3---view-library]]  
 [[Sprint Review (French)|Sprint-review#sprint-3---view-library]]  
 
-## Sprint 4 - Import/Export library
+## Sprint 4 - Import/Export library 
+[[MCD + MLD|MCD-MLD#sprint-4---importexport-library]]  
+[[Wireframes and mockups|Wireframes-and-mockups#sprint-4---importexport-library]]  
+  
+[[Class diagrams|Class-diagram#sprint-4---importexport-library]]  
+[[Sequence diagrams|Sequence-diagram#sprint-4---importexport-library]]  
+[[UML diagrams|UML-diagram#sprint-4---importexport-library]]  
+  
+[[Functionnalities|Sprint-4-functionnalities]]  
+[[Technical documentation|Technical-documentation#sprint-4---importexport-library]]
+  
+[[Sprint Retrospective (French)|Sprint-retrospective#sprint-4---importexport-library]]  
+[[Sprint Review (French)|Sprint-review#sprint-4---importexport-library]]  
 
 ## Teachers' expectations and Project conventions
 [Kickoff Project](https://bitbucket.org/NGY_CPNV/projetcsharp_2019_2020/wiki/Kickoffprojetcsharp.md)  
-[MVVM Pattern](https://docs.microsoft.com/en-us/previous-versions/msp-n-p/hh848246(v=pandp.10)?redirectedfrom=MSDN)  
 [[The notion of "DONE"|Notion-of-DONE]]  
 
 [C# Coding Standards](https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md)  
