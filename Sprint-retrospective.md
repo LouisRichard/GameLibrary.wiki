@@ -26,5 +26,16 @@
 * La qualité du nouveau code laissait à désirer.
 
 ## Sprint 3 - View library
+### The good :  
+* La quasi totalité du travail prévu a été effectué.  
+* Le produit livré était, cette fois-ci, fonctionnel.
+* Les diagrammes UML ont enfin été commencé
+* Nous avons travaillé efficacement.
+* Meilleure cohésion dans l'équipe depuis le début du projet.
+### The not so good :  
+* Le code produit aurait vraiment besoins d'être optimisé.
+* Le code produit n'est pas de très bonne qualité.
+* IceScrum n'a presque pas été utilisé de tout le sprint.
+* Les diagrammes de séquence ne sont toujours pas fait.
 
 ## Sprint 4 - Import/Export library
