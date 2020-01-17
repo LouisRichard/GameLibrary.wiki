@@ -13,8 +13,21 @@ Pour le IceScrum, je ne m'attendais à ce que tous les sprints soient déjà pla
 Nous pensons donc utiliser une propriété du formulaire (LoginRegister) pour qu'il se rouvre au même endroit où il a été fermé et stocker la position de la fenêtre de la bibliothèque (MyLibrary) dans un JSON.  
 **PO** : C'est OK, vous avez mon accord.
 
-## Sprint 2 - Add game to library
+## ~~Sprint 2 - Add game to library~~
+La review fut un peu chaotique car le programme avait de gros problèmes. Après un accord passé avec le **PO**, les devs **D1** et **D2** n'ont pas besoin de rédiger le PV de la Sprint review du Sprint 2.
 
 ## Sprint 3 - View library
-
-## Sprint 4 - Import/Export library
+**PO** : Nous allons commencer par tester l'application.  
+**PO** : Si j'essaye de me loguer au premier lancement de l'application, une erreur de la base de données survient.  
+**D1** : En effet, je crois que la création de la DB se fait au premier register. Comme vous essayez de vous loguer, le programme cherche la BD avant de l'avoir créée.  
+**PO** : Nouveau problème! Dans le formulaire d'ajout de jeu, si je génère une erreur et qu'après je confirme de bonnes datas, l'erreur est toujours présente au prochain lancement de la fenêtre.  
+**D1** : En effet, il faut absolument régler ça pour le release finale.  
+**PO** : Vous avez un gros problème dans votre appli : quand j’édite un jeu et que je confirme, il me l'ajoute à ma bibliothèque plutôt que modifier l'entrée sélectionnée.  
+**D1** : Il est clair que nous devons résoudre ce bug pour la release finale.  
+**P0** : Maintenant voyons les stories IceScrum. En effet l'UPDATE du CRUD ne marche pas, comme nous l'avons constaté. Il y a aussi la story "Documentation code" où il vous manque toujours les diagrammes de séquence.  
+**Apparition soudaine de D2 qui a eu 22 minutes de retard à cause de Travys**  
+**PO** : Bonjour **D2**, nous en sommes aux fonctionnalités pas réussie. Comme nous l'avons vu avec **D1**, il faut revoir votre UPDATE ainsi que le champ d'erreur du formulaire.  
+**PO** : **D1**, créez les stories du Sprint 4 dans votre Backlog IceScrum et ajoutez les problèmes rencontrés pendant la review à vos Issues GitHub.  
+**D1** : D'accord, bonne journée.  
+**PO** : Bonne journée.  
+**D2** : Bonne journée.
