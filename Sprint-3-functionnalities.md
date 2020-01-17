@@ -13,7 +13,7 @@ CRUD as Create, Read, Update, Delete. As CRUD means four things, you'll find wha
   
 _CREATE_. The first letter of the CRUD is represented in the process of adding a game to your library.  
 _READ_. The second letter of the CRUD is represented in the process of viewing your library.  
-_UPDATE_. The third letter of the CRUD is represented in the process of editing a game from your library.  
+~~_UPDATE_. The third letter of the CRUD is represented in the process of editing a game from your library.~~   
 _DELETE_. The fourth letter of the CRUD is represented in the process of deleting a game from your library.  
 ###### what a nice poem :=)
 
