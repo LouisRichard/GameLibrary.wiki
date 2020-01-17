@@ -8,16 +8,19 @@ Not done.
 Not done.
 
 ## Sprint 4 - Import/Export library
-![import]()
-![export]()
+You can now click on the picture to open them in fullscreen.  
+  
+
+[![import]()]()  
+[![export]()]()
   
 We also made the diagrams that we missed on the previous sprints :  
 Register/Login  
-![register]()  
-![login-sequence](https://github.com/LouisRichard/GameLibrary/blob/Sprint4/Documentation/Export/SP4_SequenceDiagram-Login.png)
+[![register]()]()  
+[![login-sequence](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-Login.png)](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-Login.png)
   
 Add a game  
-![add a game]()
+[![add a game]()]()
   
 View library  
-![view library]()
+[![view library]()]()
