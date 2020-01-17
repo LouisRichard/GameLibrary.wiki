@@ -49,8 +49,7 @@ This page is the hub of the documentation. Everything about the documentation wi
 [[Functionnalities|Sprint-4-functionnalities]]  
 [[Technical documentation|Technical-documentation#sprint-4---importexport-library]]
   
-[[Sprint Retrospective (French)|Sprint-retrospective#sprint-4---importexport-library]]  
-[[Sprint Review (French)|Sprint-review#sprint-4---importexport-library]]  
+[[Sprint Retrospective (French)|Sprint-retrospective#sprint-4---importexport-library]]   
 
 ## Teachers' expectations and Project conventions
 [Kickoff Project](https://bitbucket.org/NGY_CPNV/projetcsharp_2019_2020/wiki/Kickoffprojetcsharp.md)  
