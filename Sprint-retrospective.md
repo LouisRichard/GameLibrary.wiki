@@ -39,3 +39,11 @@
 * Les diagrammes de séquence ne sont toujours pas fait.
 
 ## Sprint 4 - Import/Export library
+
+### The good :  
+* Une partie du travail manqué a été rattrapé (diagrammes de séquence, doc, etc..)
+### The not so good :
+* Peu de code a été produit durant ce sprint (aucunes des fonctionnalités prévues pour ce sprint n'ont été implémentées)
+* Moins bonne cohésion entre les membres de l'équipe
+* Un des devs est tombé malade durant le sprint
+* Les deux devs ont subit une chute de motivation durant l'entièreté du Sprint 4
