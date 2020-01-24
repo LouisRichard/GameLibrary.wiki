@@ -1,15 +1,15 @@
-## CRUD (From [[Sprint 3|Sprint-3-functionnalities#crud-not-fully-implemented]])
-The only part left to do for the CRUD is the Update part.  
+## ~R of the CRUD~ (From [[Sprint 3|Sprint-3-functionnalities#crud-not-fully-implemented]]) (Not implemented)
+The only part left to do of the CRUD is the Update part.  
   
 _UPDATE_. The third letter of the CRUD is represented in the process of editing a game from your library.  
   
-## Export  
+## ~Export~ (Not implemented)
 This functallity allows you to leave the living room PC to finally be on your own!  
   
 This functionnality allows you to extract your library in a file.  
 This will allow you to transfer your database from a computer to another.
 
-## Import  
+## ~Import~ (Not implemented)
 This functionnality allows you to move into your own *house*!  
   
 This functionnality allows you to import a database previously extracted from your library.
