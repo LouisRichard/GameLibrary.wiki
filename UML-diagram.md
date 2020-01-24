@@ -17,3 +17,4 @@ Add game
 
 
 ## Sprint 4 - Import/Export library
+As we didn't code the import-export functionnality, we didn't make the diagrams related to it
