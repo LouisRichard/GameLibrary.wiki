@@ -9,4 +9,4 @@ By following this guide, you should be able to use our program.
 * Download [SP4_SetupGameLibrary.msi](https://github.com/LouisRichard/GameLibrary/raw/master/Installer/SP4_SetupGameLibrary.msi).
 * Run SP4_SetupGameLibrary.msi after the download is complete.
   
-You can now launch **GameLibrary.exe** and proceed through your registration.
+You can now launch **GameLibrary** and proceed through your registration.
