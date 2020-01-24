@@ -16,11 +16,11 @@ You can now click on the picture to open them in fullscreen.
   
 We also made the diagrams that we missed on the previous sprints :  
 Register/Login  
-[![register]()]()  
+[![register](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-Login.png)](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-Login.png)  
 [![login-sequence](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-Login.png)](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-Login.png)
   
 Add a game  
-[![add a game]()]()
+[![add a game](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-AddAGame.png)](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-AddAGame.png)
   
 View library  
 [![view library]()]()
