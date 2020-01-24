@@ -44,6 +44,7 @@ This page is the hub of the documentation. Everything about the documentation wi
   
 [[Class diagrams|Class-diagram#sprint-4---importexport-library]]  
 [[Sequence diagrams|Sequence-diagram#sprint-4---importexport-library]]  
+[[UML diagrams|UML-diagram#sprint-4---importexport-library]]  
   
 [[Functionnalities|Sprint-4-functionnalities]]  
 [[Technical documentation|Technical-documentation#sprint-4---importexport-library]]
