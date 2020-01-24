@@ -23,4 +23,4 @@ Add a game
 [![add a game](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-AddAGame.png)](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-AddAGame.png)
   
 View library  
-[![view library]()]()
+[![view library](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-ViewLibrary.png)](https://github.com/LouisRichard/GameLibrary/raw/Sprint4/Documentation/Export/SP4_SequenceDiagram-ViewLibrary.png)
