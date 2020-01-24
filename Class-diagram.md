@@ -29,6 +29,10 @@ We chose to make a diagram only for our exceptions because they take a lot of sp
 ![exception_class diagram](https://github.com/LouisRichard/GameLibrary/blob/Sprint3/Documentation/Export/SP3_ClassDiagrams-Exception.png)
 
 ## Sprint 4 - Import/Export library
+We made our diagrams using astah this time. The style changes a bit but there aren't a lot of changes
 ### DataManager
+![datamanager_class diagram](https://github.com/LouisRichard/GameLibrary/blob/Sprint4/Documentation/Export/SP4_ClassDiagrams-DataManager.png)
 ### DatabaseManager
+![exception_class diagram](https://github.com/LouisRichard/GameLibrary/blob/Sprint4/Documentation/Export/SP4_ClassDiagrams-DatabaseManager.png)
 ### Exception
+![exception_class diagram](https://github.com/LouisRichard/GameLibrary/blob/Sprint4/Documentation/Export/SP4_ClassDiagrams-Exception.png)
