@@ -45,7 +45,12 @@ These mockups didn't change, you can find their last version under [[Sprint 1|Wi
 ## Sprint 4 - Import/Export library
 ### Wireframes
 #### LoginRegister form
+This wireframe didn't change, you can find the last version under [[Sprint 2|Wireframes-and-mockups#loginregister-form-2]].
 #### MyLibrary form
+This wireframe didn't change, you can find the last version under [[Sprint 3|Wireframes-and-mockups##mylibrary-form-3]].
 ### Mockups
 #### LoginRegister form
+These mockups didn't change, you can find their last version under [[Sprint 1|Wireframes-and-mockups#loginregister-form-1]].
 #### MyLibrary form
+These mockups didn't change, you can find their last version under [[Sprint 3|Wireframes-and-mockups#mylibrary-form-4]]. The mockup for MyLibrary changed a little, we added games instead of _Cell content 1_.  
+![Mockup_MyLibrary](https://github.com/LouisRichard/GameLibrary/blob/Sprint4/Documentation/Export/SP4_MyLibrary.png)
